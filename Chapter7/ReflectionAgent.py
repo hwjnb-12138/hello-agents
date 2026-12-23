@@ -156,7 +156,7 @@ class ReflectionAgent(Agent):
             messages.append({
                 "role": "assistant",
                 "content": response.content,
-                "resoning_content": response.resoning_content,
+                "reasoning_content": response.reasoning_content,
                 "tool_calls": [{
                     "id": tc["id"],
                     "type": "function",

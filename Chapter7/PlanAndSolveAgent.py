@@ -183,4 +183,4 @@ class PlanAndSolveAgent(Agent):
                     "content": f"工具 {tool_call['name']} 执行结果: {result}"
                 })
         
-        return self.llm.invoke
+        return self.llm.invoke(messages, **kwargs)

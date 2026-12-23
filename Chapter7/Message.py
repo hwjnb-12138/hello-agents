@@ -21,7 +21,9 @@ class Message(BaseModel):
     def to_dict(self) -> Dict[str, Any]:
         return {
             "role": self.role,
-            "content": self.content
+            "content": self.content,
+            "timestamp": self.timestamp,
+            "metadata": self.metadata
         }
 
     def __str__(self) -> str:

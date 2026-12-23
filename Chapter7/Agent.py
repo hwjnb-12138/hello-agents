@@ -35,7 +35,7 @@ class Agent(ABC):
         return self._history.copy()
     
     def clear_history(self):
-        self.history.clear()
+        self._history.clear()
 
     def list_tools(self):
         if self.tool_registry:
